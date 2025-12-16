@@ -1,0 +1,7 @@
+[
+    {"id": "1", "nombre": "Producto 1", "precio": 1234, "img":"img/generico.jpg"},
+    {"id": "2", "nombre": "Producto 2", "precio": 1234, "img":"img/negro.jpg"},
+    {"id": "3", "nombre": "Producto 3", "precio": 1234, "img":"img/playero.jpg"},
+    {"id": "4", "nombre": "Producto 4", "precio": 1234, "img":"img/cosplay.jpg"},
+    {"id": "5", "nombre": "Producto 1", "precio": 1234, "img":"img/duckvader.jpg"}
+]

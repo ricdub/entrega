@@ -1,0 +1,133 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+body {
+    font-family: "Poppings", sans-serif;
+    line-height: 1.5;
+    font-size: 1.6rem;
+
+    background-color: rgba(255, 255, 0, 0.769);
+    color: darkblue ;
+
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+
+}
+
+main {
+    width: 80%;
+    margin: auto;
+    padding-bottom: 1rem;
+
+    flex: 1;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+h1 {
+    color: black;
+    font-size: 3rem;
+    font-weight: 800;
+    line-height: 1.15;
+}
+
+h2 {
+    color: black;
+    font-size: 2.5rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+.btn {
+     background: gold;
+     color: black;
+     border: none;
+     font-size: 1.6rem;
+     font-weight: bold;
+     padding: 1.6rem;
+     border-radius: 1rem;
+    }
+
+header, footer {
+    background: blueviolet;
+    color: aliceblue;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.div-log {
+    margin-left: 2rem;
+    font-size: 3rem;
+    font-weight: bold;    
+}
+
+.logo, .header-nav ul li a{
+    text-decoration: none;
+    font-size: 3rem;
+    color: inherit;
+    display: inline-block;
+    padding: 2rem;
+}
+
+.header-nav {
+    margin-right: 2 rem;
+}
+
+.header-nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin: 2rem;
+}
+
+.contenedpr {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.card{
+    background: blueviolet;
+    color: black;
+    width: 40rem;
+    padding-bottom: 2rem;
+    border-radius: 1rem;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;  
+}
+
+.card img {
+    width: 100%;
+}
+
+@media(max-width:768px){
+    .contenedpr{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    header .div-log, .header-nav{
+        margin: 0;
+    }
+    .contenedpr{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}
