@@ -15,34 +15,36 @@ document.addEventListener("DOMContentLoaded", () => {
             return res.json(); 
         })  
         .then((data) => {
-            data.forEach (producto => {
-                const tarjeta = document.createElement("article")
-                tarjeta.classList.add("card")
+            data.forEach ((producto) => {
+                const tarjeta = document.createElement("article");
+                tarjeta.classList.add("card");
 
-                const img = document.createElement("img")
+                const img = document.createElement("img");
                 img.alt = producto.nombre;
-                img.src = `./${producto.img}`
+                img.src = `./${producto.img}`;
 
-                const titulo = document.createElement("h3")
+                const titulo = document.createElement("h3");
                 titulo.textContent = producto.nombre;
-                const precio = document.createElement("p")
-                precio.textContent = `$${producto.precio}`
-                const boton = document.createElement("button")
+
+                const precio = document.createElement("p");
+                precio.textContent = `$${producto.precio}`;
+
+                const boton = document.createElement("button");
                 boton.classList.add("btn");
-                boton.textContent = "agregar al carrito"
+                boton.textContent = "agregar al carrito";
                 boton.addEventListener("click", () => {
                     agregarAlCarrito(producto)
-                })
+                });
 
-                tarjeta.appendChild(img)
-                tarjeta.appendChild(titulo)
-                tarjeta.appendChild(precio)
-                tarjeta.appendChild(boton)
+                tarjeta.appendChild(img);
+                tarjeta.appendChild(titulo);
+                tarjeta.appendChild(precio);
+                tarjeta.appendChild(boton);
 
-                contenedor.appendChild(tarjeta)
+                contenedor.appendChild(tarjeta);
 
-             })
+             });
          })
          .catch((err) => console.log(err));
 
-})
+});
